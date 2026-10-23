@@ -3,7 +3,7 @@
 int main()
 {
     int n,d,c=0,dup1,dup2;
-    float sum=0.0;
+    double sum=0.0;
     printf("Enter a number to check...");
     scanf("%d", &n);
      dup1=n;
@@ -19,7 +19,7 @@ int main()
     while(dup2!=0)
     {
       d=dup2%10;
-      sum+=pow((float)d,c);
+      sum+=pow((double)d,c);
       dup2/=10;
     }
 
